@@ -1,0 +1,22 @@
+
+
+
+
+
+.subdivisao{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100px;
+    heigth: 100px;
+}
+
+.preta{
+    background-color: black;
+}
+
+.branca{
+    blackground-color: white;
+}
+
+
